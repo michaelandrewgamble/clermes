@@ -1,0 +1,12 @@
+name: clermes
+label: Clermes
+version: 0.1.0
+description: An unofficial, Claude-inspired theme for Hermes 1.0 (neutral greys, a clay accent, soft shapes, light and dark). Registers the theme only; pick it in Settings, Appearance, Theme. Not affiliated with Anthropic.
+manifest_version: 1
+kind: standalone
+author: michaelandrewgamble
+license: MIT
+requires_hermes: ">=1.0.7"
+capabilities: []
+requires_env: []
+python_dependencies: []
