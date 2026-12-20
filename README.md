@@ -7,7 +7,10 @@ in light and dark.
 > sponsored by Anthropic or Nous Research. "Claude" is a trademark of Anthropic,
 > PBC, and is used here only to describe the look the theme takes after.
 
-<!-- Screenshots: docs/home-light.png, docs/home-dark.png, docs/chat-light.png, docs/chat-dark.png -->
+| Light | Dark |
+| --- | --- |
+| ![New chat, light](docs/home-light.png) | ![New chat, dark](docs/home-dark.png) |
+| ![A chat, light](docs/chat-light.png) | ![A chat, dark](docs/chat-dark.png) |
 
 ## What it changes
 
